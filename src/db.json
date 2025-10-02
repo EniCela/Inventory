@@ -1,0 +1,537 @@
+{
+  "jobsites": [
+    {
+      "id": "jobsite-1",
+      "name": "NYC Job Site A",
+      "status": "On Road",
+      "category": [
+        "scaffold",
+        "sidewalk",
+        "shoring"
+      ],
+      "inventory": [
+        {
+          "id": "inv-1",
+          "item": "Steel Beam",
+          "quantity": 2020,
+          "description": "20ft I-beams, heavy duty",
+          "notes": "Priority delivery",
+          "category": [
+            "scaffold",
+            "sidewalk",
+            "shoring"
+          ]
+        },
+        {
+          "id": "inv-2",
+          "item": "Steel Beam",
+          "quantity": 2020,
+          "description": "20ft I-beams, heavy duty",
+          "notes": "Priority delivery",
+          "category": [
+            "scaffold",
+            "sidewalk",
+            "shoring"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jobsite-2",
+      "name": "Brooklyn Project B",
+      "status": "Completed",
+      "category": [
+        "scaffold"
+      ],
+      "inventory": [
+        {
+          "id": "inv-3",
+          "item": "Scaffolding",
+          "quantity": 100,
+          "description": "Lightweight scaffolding set",
+          "notes": "",
+          "category": [
+            "scaffold"
+          ]
+        },
+        {
+          "id": "inv-4",
+          "item": "Safety Nets",
+          "quantity": 30,
+          "description": "Fire-retardant safety nets",
+          "notes": "Installed on site",
+          "category": [
+            "scaffold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jobsite-3",
+      "name": "Queens Highrise C",
+      "status": "On Hold",
+      "category": [
+        "sidewalk"
+      ],
+      "inventory": [
+        {
+          "id": "inv-5",
+          "item": "Plywood Sheets",
+          "quantity": 2002,
+          "description": "3/5 inch plywood",
+          "notes": "Waiting for approval",
+          "category": [
+            "sidewalk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jobsite-4",
+      "name": "Bronx Mall D",
+      "status": "On Road",
+      "category": [
+        "shoring",
+        "sidewalk"
+      ],
+      "inventory": [
+        {
+          "id": "inv-6",
+          "item": "Rebar",
+          "quantity": 500111,
+          "description": "16mm steel reinforcement bars",
+          "notes": "Rust protection applied",
+          "category": [
+            "shoring",
+            "sidewalk"
+          ]
+        },
+        {
+          "id": "inv-7",
+          "item": "Rebar",
+          "quantity": 500,
+          "description": "16mm steel reinforcement bars",
+          "notes": "Rust protection applied",
+          "category": [
+            "shoring",
+            "sidewalk"
+          ]
+        },
+        {
+          "id": "inv-8",
+          "item": "Formwork Panels",
+          "quantity": 70,
+          "description": "Reusable formwork",
+          "notes": "Delivery scheduled tomorrow",
+          "category": [
+            "shoring",
+            "sidewalk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jobsite-5",
+      "name": "Manhattan Tower E",
+      "status": "Completed",
+      "category": [
+        "scaffold",
+        "sidewalk"
+      ],
+      "inventory": [
+        {
+          "id": "inv-9",
+          "item": "Glass Panels",
+          "quantity": 120,
+          "description": "Tempered safety glass",
+          "notes": "Fragile, handle with care",
+          "category": [
+            "scaffold",
+            "sidewalk"
+          ]
+        },
+        {
+          "id": "inv-10",
+          "item": "Insulation Boards",
+          "quantity": 300,
+          "description": "Thermal insulation boards",
+          "category": [
+            "scaffold",
+            "sidewalk"
+          ],
+          "notes": "Installed on upper floors"
+        }
+      ]
+    },
+    {
+      "id": "jobsite-6",
+      "name": "Staten Island Complex F",
+      "status": "On Road",
+      "category": [
+        "scaffold",
+        "sidewalk",
+        "shoring"
+      ],
+      "inventory": [
+        {
+          "id": "inv-23",
+          "item": "Concrete Mix",
+          "quantity": 60,
+          "description": "High strength mix",
+          "notes": "",
+          "category": [
+            "scaffold",
+            "sidewalk",
+            "shoring"
+          ]
+        },
+        {
+          "id": "inv-24",
+          "item": "Steel Beams",
+          "quantity": 25,
+          "description": "10m steel beams",
+          "notes": "Urgent",
+          "category": [
+            "scaffold",
+            "sidewalk",
+            "shoring"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jobsite-7",
+      "name": "Bronx Office G",
+      "status": "In Progress",
+      "category": [
+        "shoring"
+      ],
+      "inventory": [
+        {
+          "id": "inv-25",
+          "item": "Glass Panels",
+          "quantity": 80,
+          "description": "Tempered glass",
+          "notes": "",
+          "category": [
+            "shoring"
+          ]
+        },
+        {
+          "id": "inv-26",
+          "item": "Insulation Foam",
+          "quantity": 150,
+          "description": "Spray foam insulation",
+          "notes": "",
+          "category": [
+            "shoring"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jobsite-8",
+      "name": "Queens Warehouse H",
+      "status": "On Hold",
+      "category": [
+        "scaffold",
+        "sidewalk",
+        "shoring"
+      ],
+      "inventory": [
+        {
+          "id": "inv-27",
+          "item": "Support Jacks",
+          "quantity": 50,
+          "description": "Steel adjustable jacks",
+          "notes": "",
+          "category": [
+            "scaffold",
+            "sidewalk",
+            "shoring"
+          ]
+        },
+        {
+          "id": "inv-28",
+          "item": "Formwork Panels",
+          "quantity": 80,
+          "description": "Reusable formwork",
+          "notes": "",
+          "category": [
+            "scaffold",
+            "sidewalk",
+            "shoring"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jobsite-9",
+      "name": "Manhattan Retail I",
+      "status": "Completed",
+      "category": [
+        "sidewalk"
+      ],
+      "inventory": [
+        {
+          "id": "inv-29",
+          "item": "Scaffolding",
+          "quantity": 120,
+          "description": "Lightweight scaffolding",
+          "notes": "",
+          "category": [
+            "sidewalk"
+          ]
+        },
+        {
+          "id": "inv-30",
+          "item": "Safety Nets",
+          "quantity": 40,
+          "description": "Fire-retardant nets",
+          "notes": "",
+          "category": [
+            "sidewalk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jobsite-10",
+      "name": "Brooklyn Residential J",
+      "status": "On Road",
+      "category": [
+        "scaffold"
+      ],
+      "inventory": [
+        {
+          "id": "inv-31",
+          "item": "Concrete Mix",
+          "quantity": 90,
+          "description": "High strength concrete",
+          "notes": "",
+          "category": [
+            "scaffold"
+          ]
+        },
+        {
+          "id": "inv-32",
+          "item": "Steel Rods",
+          "quantity": 200,
+          "description": "Reinforcement rods",
+          "notes": "",
+          "category": [
+            "scaffold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jobsite-11",
+      "name": "Harlem School Renovation K",
+      "status": "In Progress",
+      "category": [
+        "scaffold",
+        "sidewalk"
+      ],
+      "inventory": [
+        {
+          "id": "inv-33",
+          "item": "Concrete Mix",
+          "quantity": 70,
+          "description": "High-strength concrete bags",
+          "notes": "",
+          "category": [
+            "scaffold",
+            "sidewalk"
+          ]
+        },
+        {
+          "id": "inv-34",
+          "item": "Steel Beams",
+          "quantity": 30,
+          "description": "Structural steel",
+          "notes": "Urgent",
+          "category": [
+            "scaffold",
+            "sidewalk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jobsite-12",
+      "name": "Bronx Bridge L",
+      "status": "On Road",
+      "category": [
+        "shoring"
+      ],
+      "inventory": [
+        {
+          "id": "inv-35",
+          "item": "Scaffolding",
+          "quantity": 150,
+          "description": "Heavy-duty scaffolding",
+          "notes": "",
+          "category": [
+            "shoring"
+          ]
+        },
+        {
+          "id": "inv-36",
+          "item": "Safety Nets",
+          "quantity": 60,
+          "description": "Fire-retardant nets",
+          "notes": "Installed on site",
+          "category": [
+            "shoring"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jobsite-13",
+      "name": "Queens Library M",
+      "status": "Completed",
+      "category": [
+        "scaffold",
+        "sidewalk"
+      ],
+      "inventory": [
+        {
+          "id": "inv-37",
+          "item": "Plywood Sheets",
+          "quantity": 300,
+          "description": "3/4 inch plywood",
+          "notes": "",
+          "category": [
+            "scaffold",
+            "sidewalk"
+          ]
+        },
+        {
+          "id": "inv-38",
+          "item": "Cranes",
+          "quantity": 1,
+          "description": "Tower crane, 50m height",
+          "notes": "Operational",
+          "category": [
+            "scaffold",
+            "sidewalk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jobsite-14",
+      "name": "Brooklyn Apartment N",
+      "status": "On Hold",
+      "category": [
+        "scaffold"
+      ],
+      "inventory": [
+        {
+          "id": "inv-39",
+          "item": "Ladders",
+          "quantity": 25,
+          "description": "Aluminum ladders 12ft",
+          "notes": "",
+          "category": [
+            "scaffold"
+          ]
+        },
+        {
+          "id": "inv-40",
+          "item": "Safety Helmets",
+          "quantity": 50,
+          "description": "OSHA approved helmets",
+          "notes": "",
+          "category": [
+            "scaffold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jobsite-15",
+      "name": "Manhattan Office O",
+      "status": "In Progress",
+      "category": [
+        "scaffold",
+        "sidewalk"
+      ],
+      "inventory": [
+        {
+          "id": "inv-41",
+          "item": "Support Jacks",
+          "quantity": 45,
+          "description": "Adjustable steel jacks",
+          "notes": "",
+          "category": [
+            "scaffold",
+            "sidewalk"
+          ]
+        },
+        {
+          "id": "inv-42",
+          "item": "Formwork Panels",
+          "quantity": 90,
+          "description": "Reusable formwork panels",
+          "notes": "",
+          "category": [
+            "scaffold",
+            "sidewalk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4dda",
+      "name": "eni",
+      "status": "Completed",
+      "category": [
+        "sidewalk",
+        "scaffold",
+        "shoring"
+      ],
+      "inventory": []
+    },
+    {
+      "id": "7a8e",
+      "name": "test1",
+      "status": "In Progress",
+      "category": [
+        "sidewalk"
+      ],
+      "inventory": []
+    },
+    {
+      "id": "a3d8",
+      "name": "eni test",
+      "status": "Completed",
+      "category": [
+        "sidewalk"
+      ],
+      "inventory": []
+    },
+    {
+      "id": "7bfd",
+      "name": "test route",
+      "status": "Completed",
+      "category": [
+        "scaffold",
+        "sidewalk"
+      ],
+      "inventory": []
+    },
+    {
+      "id": "7d95",
+      "name": "test eni",
+      "status": "In Progress",
+      "category": [
+        "sidewalk",
+        "scaffold"
+      ],
+      "inventory": []
+    }
+  ]
+}
