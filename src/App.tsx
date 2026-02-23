@@ -1,4 +1,4 @@
-import "./App.css";
+// import "./App.css";
 import { Routes, Route } from "react-router-dom";
 import JobStatusDashboard from "./pages/JobsSiteDashboard";
 import JobsCategoryItem from "./pages/JobsCategoryItem";

@@ -26,5 +26,10 @@
 
  "types": ["jest", "node"],
   },
-  "include": ["src"]
+  "include": ["src"],
+   "exclude": [
+    "src/test",
+    "**/*.test.ts",
+    "**/*.test.tsx"
+  ]
 }
